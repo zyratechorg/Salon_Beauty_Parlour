@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery | Glamour Salon</title>
+    <meta name="description"
+        content="Browse our gallery of stunning hair transformations, bridal looks, nail art, and beauty treatments at Glamour Salon.">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700&family=Lexend+Deca:wght@400;700&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
+    <script src="https://unpkg.com/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" sizes="any">
+
+</head>
+
+<body class="bg-brand-bg text-brand-text transition-colors duration-300">
+
+    <!-- Navbar -->
+    <nav
+        class="sticky top-0 z-50 bg-brand-bg border-b border-brand-border transition-colors duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Logo -->
+                <a href="index.html" class="flex items-center cursor-pointer">
+                    <div class="relative">
+                        <i data-lucide="scissors" class="h-10 w-10 text-brand-accent animate-pulse"></i>
+                        <div class="absolute inset-0 bg-brand-accent blur-xl opacity-20 rounded-full"></div>
+                    </div>
+                    <span class="ms-3 text-2xl font-heading font-bold text-brand-text tracking-wide">
+                        Glamour<span class="text-brand-accent">Salon</span>
+                    </span>
+                </a>
+
+                <!-- Desktop Menu -->
+                <div class="hidden min-[1100px]:block">
+                    <div class="ms-10 flex items-center space-x-8">
+                        <a href="index.html" class="px-3 py-2 text-sm font-medium text-brand-textSec hover:text-brand-text transition-all duration-300 relative group">
+                            Home 1
+                            <span class="absolute bottom-0 start-0 w-full h-0.5 bg-brand-accent transform scale-x-0 group-hover:scale-x-100 transition-transform duration-300"></span>
+                        </a>
+                        <a href="home-v2.html" class="px-3 py-2 text-sm font-medium text-brand-textSec hover:text-brand-text transition-all duration-300 relative group">
+                            Home 2
+                            <span
+                                class="absolute bottom-0 start-0 w-full h-0.5 bg-brand-accent transform scale-x-0 group-hover:scale-x-100 transition-transform duration-300"></span>
+                        </a>
+                        <a href="about.html"
+                            class="px-3 py-2 text-sm font-medium text-brand-textSec hover:text-brand-text transition-all duration-300 relative group">
+                            About
+                            <span
+                                class="absolute bottom-0 start-0 w-full h-0.5 bg-brand-accent transform scale-x-0 group-hover:scale-x-100 transition-transform duration-300"></span>
+                        </a>
+                        <a href="services.html" class="px-3 py-2 text-sm font-medium text-brand-textSec hover:text-brand-text transition-all duration-300 relative group">
+                            Services
+                            <span class="absolute bottom-0 start-0 w-full h-0.5 bg-brand-accent transform scale-x-0 group-hover:scale-x-100 transition-transform duration-300"></span>
+                        </a>
+                        <a href="gallery.html" class="px-3 py-2 text-sm font-medium text-brand-textSec hover:text-brand-text transition-all duration-300 relative group">
+                            Gallery
+                            <span class="absolute bottom-0 start-0 w-full h-0.5 bg-brand-accent transform scale-x-0 group-hover:scale-x-100 transition-transform duration-300"></span>
+                        </a>
+                        <a href="contact.html" class="px-3 py-2 text-sm font-medium text-brand-textSec hover:text-brand-text transition-all duration-300 relative group">
+                            Contact
+                            <span class="absolute bottom-0 start-0 w-full h-0.5 bg-brand-accent transform scale-x-0 group-hover:scale-x-100 transition-transform duration-300"></span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Action Buttons -->
+                <div class="hidden min-[1100px]:flex items-center space-x-4">
+                    <button id="theme-toggle"
+                        class="p-2 rounded-full text-brand-textSec hover:text-brand-accent hover:bg-brand-bgSec transition-colors theme-icon"
+                        aria-label="Toggle Theme">
+                    </button>
+                    <span class="text-brand-textSec font-bold text-sm cursor-pointer hover:text-brand-accent" onclick="document.documentElement.dir = document.documentElement.dir === 'rtl' ? 'ltr' : 'rtl'">RTL</span>
+
+
+                    <a href="signup.html" class="px-5 py-2 rounded-full border border-brand-accent text-brand-text hover:bg-brand-accent hover:text-white transition-all duration-300 text-sm font-bold shadow-neon hover:shadow-neon-strong">Sign Up</a>
+                    <a href="appointments.html" class="px-5 py-2 rounded-full border border-brand-accent text-brand-accent hover:bg-brand-accent hover:text-white transition-all duration-300 text-sm font-bold shadow-neon hover:shadow-neon-strong">Book Now</a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <div class="-me-2 flex min-[1100px]:hidden items-center space-x-4">
+                    <button id="menu-toggle"
+                        class="inline-flex items-center justify-center p-2 rounded-md text-brand-textSec hover:text-brand-text hover:bg-brand-bgSec focus:outline-none">
+                        <i data-lucide="menu" id="menu-open-icon" class="block h-8 w-8 text-brand-accent"></i>
+                        <i data-lucide="x" id="menu-close-icon" class="hidden h-8 w-8 text-brand-accent"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu (Hidden by default) -->
+        <div id="mobile-menu" class="hidden min-[1100px]:hidden absolute top-20 start-0 w-full h-screen bg-black/50 z-40">
+            <div
+                class="absolute end-0 top-0 w-64 h-full bg-brand-bgSec shadow-2xl p-6 flex flex-col space-y-4 transform transition-transform duration-300 border-s border-brand-border overflow-y-auto">
+                <div class="flex flex-col space-y-2">
+                    <h3 class="text-sm font-bold text-brand-textSec uppercase tracking-wider mb-2">Home</h3>
+                    <a href="index.html" class="text-lg font-medium text-brand-text hover:text-brand-accent">Classic
+                        View</a>
+                    <a href="home-v2.html"
+                        class="text-lg font-medium text-brand-text hover:text-brand-accent">Immersive</a>
+                </div>
+
+                <div class="w-full h-px bg-brand-border"></div>
+
+                <div class="flex flex-col space-y-2">
+                    <a href="services.html"
+                        class="text-lg font-medium text-brand-textSec hover:text-brand-text">Services</a>
+                    <a href="about.html"
+                        class="text-lg font-medium text-brand-textSec hover:text-brand-text">About</a>
+                    <a href="about.html" class="text-lg font-medium text-brand-accent">About</a>
+                    <a href="contact.html"
+                        class="text-lg font-medium text-brand-textSec hover:text-brand-text">Contact</a>
+                </div>
+
+                <div class="pt-4 border-t border-brand-border flex flex-col space-y-3">
+                    <a href="signup.html" class="w-full py-2 text-center rounded-full border border-brand-accent text-brand-text hover:bg-brand-accent hover:text-white transition-all duration-300 font-bold mb-2">Sign Up</a>
+                    <a href="appointments.html" class="w-full py-2 text-center rounded-full border border-brand-accent text-brand-accent hover:bg-brand-accent hover:text-white transition-all duration-300 font-bold shadow-neon hover:shadow-neon-strong">Book Now</a>
+                </div>
+                <div class="flex justify-between items-center px-2 mt-4">
+                    <button id="mobile-theme-toggle"
+                        class="p-2 rounded-full text-brand-textSec hover:text-brand-accent hover:bg-brand-bgSec transition-colors theme-icon flex items-center justify-center">
+                        <!-- Icon will be inserted by JS -->
+                    </button>
+                    <span class="text-brand-textSec font-bold text-sm cursor-pointer hover:text-brand-accent" onclick="document.documentElement.dir = document.documentElement.dir === 'rtl' ? 'ltr' : 'rtl'">RTL</span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main class="min-h-screen bg-brand-bg py-12 transition-colors duration-300">
+        <!-- Gallery Hero -->
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-16 text-center">
+            <div class="max-w-3xl mx-auto animate-in fade-in slide-in-from-bottom-8 duration-700">
+                <h1 class="text-4xl md:text-5xl font-heading font-bold text-brand-text mb-6">
+                    Our <span class="text-brand-accent">Gallery</span>
+                </h1>
+                <p class="text-xl text-brand-textSec leading-relaxed text-center">
+                    A showcase of our finest work — stunning transformations, artistic styles, and happy clients.
+                    Every look tells a story.
+                </p>
+            </div>
+        </div>
+
+        <!-- Gallery Grid -->
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="columns-1 sm:columns-2 lg:columns-3 gap-6 space-y-6">
+                <!-- Gallery Item 1 -->
+                <div class="break-inside-avoid group relative overflow-hidden rounded-2xl border border-brand-border shadow-lg hover:shadow-[0_8px_30px_rgba(212,175,55,0.2)] transition-all duration-300">
+                    <img src="assets/images/hair-care-service.png" alt="Expert Hair Styling"
+                        class="w-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end">
+                        <div class="p-6">
+                            <span class="text-brand-accent text-xs font-bold uppercase tracking-wider">Hair Care</span>
+                            <h3 class="text-white text-lg font-bold mt-1">Expert Hair Styling</h3>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 2 -->
+                <div class="break-inside-avoid group relative overflow-hidden rounded-2xl border border-brand-border shadow-lg hover:shadow-[0_8px_30px_rgba(212,175,55,0.2)] transition-all duration-300">
+                    <img src="assets/images/gallery-bridal.png" alt="Bridal Transformation"
+                        class="w-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end">
+                        <div class="p-6">
+                            <span class="text-brand-accent text-xs font-bold uppercase tracking-wider">Bridal</span>
+                            <h3 class="text-white text-lg font-bold mt-1">Bridal Transformation</h3>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 3 -->
+                <div class="break-inside-avoid group relative overflow-hidden rounded-2xl border border-brand-border shadow-lg hover:shadow-[0_8px_30px_rgba(212,175,55,0.2)] transition-all duration-300">
+                    <img src="assets/images/skin-care-service.png" alt="Luxury Facial"
+                        class="w-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end">
+                        <div class="p-6">
+                            <span class="text-brand-accent text-xs font-bold uppercase tracking-wider">Skin Care</span>
+                            <h3 class="text-white text-lg font-bold mt-1">Luxury Facial Treatment</h3>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 4 -->
+                <div class="break-inside-avoid group relative overflow-hidden rounded-2xl border border-brand-border shadow-lg hover:shadow-[0_8px_30px_rgba(212,175,55,0.2)] transition-all duration-300">
+                    <img src="assets/images/gallery-hair-color.png" alt="Hair Coloring"
+                        class="w-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end">
+                        <div class="p-6">
+                            <span class="text-brand-accent text-xs font-bold uppercase tracking-wider">Hair Color</span>
+                            <h3 class="text-white text-lg font-bold mt-1">Vibrant Hair Coloring</h3>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 5 -->
+                <div class="break-inside-avoid group relative overflow-hidden rounded-2xl border border-brand-border shadow-lg hover:shadow-[0_8px_30px_rgba(212,175,55,0.2)] transition-all duration-300">
+                    <img src="assets/images/nail-treatment.png" alt="Nail Art"
+                        class="w-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end">
+                        <div class="p-6">
+                            <span class="text-brand-accent text-xs font-bold uppercase tracking-wider">Nails</span>
+                            <h3 class="text-white text-lg font-bold mt-1">Premium Nail Art</h3>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 6 -->
+                <div class="break-inside-avoid group relative overflow-hidden rounded-2xl border border-brand-border shadow-lg hover:shadow-[0_8px_30px_rgba(212,175,55,0.2)] transition-all duration-300">
+                    <img src="assets/images/gallery-spa.png" alt="Spa Treatment"
+                        class="w-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end">
+                        <div class="p-6">
+                            <span class="text-brand-accent text-xs font-bold uppercase tracking-wider">Spa</span>
+                            <h3 class="text-white text-lg font-bold mt-1">Relaxing Spa Experience</h3>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 7 -->
+                <div class="break-inside-avoid group relative overflow-hidden rounded-2xl border border-brand-border shadow-lg hover:shadow-[0_8px_30px_rgba(212,175,55,0.2)] transition-all duration-300">
+                    <img src="assets/images/gallery-makeup.png" alt="Professional Makeup"
+                        class="w-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end">
+                        <div class="p-6">
+                            <span class="text-brand-accent text-xs font-bold uppercase tracking-wider">Makeup</span>
+                            <h3 class="text-white text-lg font-bold mt-1">Professional Makeup</h3>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 8 -->
+                <div class="break-inside-avoid group relative overflow-hidden rounded-2xl border border-brand-border shadow-lg hover:shadow-[0_8px_30px_rgba(212,175,55,0.2)] transition-all duration-300">
+                    <img src="assets/images/gallery-hair-styling.png" alt="Hair Styling"
+                        class="w-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end">
+                        <div class="p-6">
+                            <span class="text-brand-accent text-xs font-bold uppercase tracking-wider">Styling</span>
+                            <h3 class="text-white text-lg font-bold mt-1">Gorgeous Hair Styling</h3>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 9 -->
+                <div class="break-inside-avoid group relative overflow-hidden rounded-2xl border border-brand-border shadow-lg hover:shadow-[0_8px_30px_rgba(212,175,55,0.2)] transition-all duration-300">
+                    <img src="assets/images/salon-products.png" alt="Premium Products"
+                        class="w-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end">
+                        <div class="p-6">
+                            <span class="text-brand-accent text-xs font-bold uppercase tracking-wider">Products</span>
+                            <h3 class="text-white text-lg font-bold mt-1">Premium Beauty Products</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- CTA Section -->
+        <section class="py-20 mt-20 bg-brand-bgSec relative overflow-hidden text-center">
+            <div class="max-w-4xl mx-auto px-4 relative z-10">
+                <h2 class="text-4xl font-heading font-bold mb-6 text-brand-text">Love what you see?</h2>
+                <p class="text-brand-textSec mb-8 text-lg">Book your appointment today and let our experts create
+                    your perfect look.</p>
+                <a href="appointments.html"
+                    class="inline-flex items-center justify-center rounded-full bg-brand-accent text-white px-10 py-4 text-lg font-bold shadow-[0_0_20px_rgba(212,175,55,0.4)] hover:shadow-[0_0_30px_rgba(212,175,55,0.7)] hover:bg-brand-accentSec transition-all duration-300">
+                    Book Your Session
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-brand-bg border-t border-brand-border pt-16 pb-8 transition-colors duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+                <div class="space-y-4">
+                    <div class="flex items-center">
+                        <i data-lucide="scissors" class="h-8 w-8 text-brand-accent"></i>
+                        <span class="ms-2 text-xl font-heading font-bold text-brand-text">GlamourSalon</span>
+                    </div>
+                    <p class="text-brand-textSec text-sm leading-relaxed">
+                        Your premier destination for expert hair styling, skin care, and complete beauty
+                        transformations. Look your best, feel your best.
+                    </p>
+                    <div class="flex space-x-4 pt-2">
+                        <a href="#"><i data-lucide="facebook"
+                                class="h-5 w-5 text-brand-textSec hover:text-brand-accent cursor-pointer transition-colors"></i></a>
+                        <a href="#"><i data-lucide="twitter"
+                                class="h-5 w-5 text-brand-textSec hover:text-brand-accent cursor-pointer transition-colors"></i></a>
+                        <a href="#"><i data-lucide="linkedin"
+                                class="h-5 w-5 text-brand-textSec hover:text-brand-accent cursor-pointer transition-colors"></i></a>
+                    </div>
+                </div>
+
+                <div>
+                    <h3 class="text-brand-text font-bold mb-4 border-b border-brand-accent inline-block pb-1">Quick
+                        Links</h3>
+                    <ul class="space-y-2 text-sm text-brand-textSec">
+                        <li><a href="about.html" class="hover:text-brand-accent transition-colors">About Us</a></li>
+                        <li><a href="about.html" class="hover:text-brand-accent transition-colors">Our Stylists</a>
+                        </li>
+                        <li><a href="services.html" class="hover:text-brand-accent transition-colors">Services</a>
+                        </li>
+                        <li><a href="contact.html" class="hover:text-brand-accent transition-colors">Contact Support</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="text-brand-text font-bold mb-4 border-b border-brand-accent inline-block pb-1">Services
+                    </h3>
+                    <ul class="space-y-2 text-sm text-brand-textSec">
+                        <li><a href="services.html?category=Hair Care"
+                                class="hover:text-brand-accent transition-colors">Hair Care</a></li>
+                        <li><a href="services.html?category=Nail Treatments"
+                                class="hover:text-brand-accent transition-colors">Nail Treatments</a></li>
+                        <li><a href="services.html?category=Skin Care"
+                                class="hover:text-brand-accent transition-colors">Skin Care</a></li>
+                        <li><a href="services.html?category=Makeup"
+                                class="hover:text-brand-accent transition-colors">Makeup & Bridal</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="text-brand-text font-bold mb-4 border-b border-brand-accent inline-block pb-1">Contact Us
+                    </h3>
+                    <ul class="space-y-4 text-sm text-brand-textSec">
+                        <li class="flex items-start">
+                            <i data-lucide="map-pin" class="h-5 w-5 text-brand-accent me-2 shrink-0"></i>
+                            <span>123 Beauty Blvd, Fashion District, Style City</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i data-lucide="phone" class="h-5 w-5 text-brand-accent me-2 shrink-0"></i>
+                            <span>+1 (800) 555-0199</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i data-lucide="mail" class="h-5 w-5 text-brand-accent me-2 shrink-0"></i>
+                            <span>booking@glamoursalon.com</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-brand-textSec text-sm">© 2026 Glamour Salon. All rights reserved.</p>
+                <div class="flex space-x-6 text-sm text-brand-textSec mt-4 md:mt-0">
+                    <a href="#" class="hover:text-brand-text">Privacy Policy</a>
+                    <a href="#" class="hover:text-brand-text">Terms of Service</a>
+                    <button id="scroll-to-top" class="text-brand-accent hover:underline">Back to Top</button>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>
+
