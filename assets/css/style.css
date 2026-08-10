@@ -1,3 +1,5 @@
+@import "tailwindcss";
+
 :root {
   --color-brand-bg: var(--brand-bg);
   --color-brand-bgSec: var(--brand-bgSec);

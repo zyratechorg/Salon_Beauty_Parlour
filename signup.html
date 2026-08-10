@@ -41,14 +41,14 @@
 
 <body class="bg-brand-bg text-brand-text font-sans antialiased selection:bg-brand-accent selection:text-brand-bg min-h-screen flex flex-col">
 
-    <!-- Top Right Controls -->
-    <div class="absolute top-4 end-4 flex items-center space-x-4 z-50">
-        <button id="theme-toggle" class="p-2 rounded-full border border-brand-border text-brand-textSec hover:text-brand-accent hover:border-brand-accent hover:bg-brand-bgSec transition-all theme-icon" aria-label="Toggle Theme">
-        </button>
-        <span class="text-brand-textSec font-bold text-sm cursor-pointer border border-brand-border px-3 py-1.5 rounded-full hover:text-brand-accent hover:border-brand-accent transition-all" onclick="document.documentElement.dir = document.documentElement.dir === 'rtl' ? 'ltr' : 'rtl'">RTL</span>
-    </div>
+    <main class="flex-grow flex flex-col items-center justify-center p-4 py-12">
+        <!-- Top Right Controls (Aligned to card with 10px gap) -->
+        <div class="w-full max-w-md flex justify-end items-center space-x-4 mb-[10px]">
+            <button id="theme-toggle" class="p-2 rounded-full border border-brand-border text-brand-textSec hover:text-brand-accent hover:border-brand-accent hover:bg-brand-bgSec transition-all theme-icon" aria-label="Toggle Theme">
+            </button>
+            <span class="text-brand-textSec font-bold text-sm cursor-pointer border border-brand-border px-3 py-1.5 rounded-full hover:text-brand-accent hover:border-brand-accent transition-all" onclick="document.documentElement.dir = document.documentElement.dir === 'rtl' ? 'ltr' : 'rtl'">RTL</span>
+        </div>
 
-    <main class="flex-grow flex items-center justify-center p-4 py-12">
         <div class="w-full max-w-md bg-brand-bgSec/60 backdrop-blur-md border border-brand-border rounded-3xl p-8 shadow-2xl animate-in zoom-in-95 duration-500">
             
             <div class="text-center mb-8">
@@ -62,7 +62,7 @@
                         Glamour<span class="text-brand-accent">Salon</span>
                     </span>
                 </a>
-                <h1 class="text-3xl font-heading font-bold text-brand-text mb-2">Create Account</h1>
+                <h1 class="text-xl font-heading font-bold text-brand-text mb-2">Create Account</h1>
                 <p class="text-brand-textSec text-sm">Join us for exclusive beauty experiences.</p>
             </div>
 
@@ -185,6 +185,21 @@
         const savedTheme = localStorage.getItem('theme') || 'dark';
         html.setAttribute('data-theme', savedTheme);
         updateThemeIcon();
+
+        // RTL Persistence
+        const savedDir = localStorage.getItem('dir') || 'ltr';
+        document.documentElement.dir = savedDir;
+
+        // Listen for RTL toggles to persist
+        document.body.addEventListener('click', (e) => {
+            const toggle = e.target.closest('[onclick*="document.documentElement.dir"]') || 
+                           (e.target.innerText && e.target.innerText.trim() === 'RTL');
+            if (toggle) {
+                setTimeout(() => {
+                    localStorage.setItem('dir', document.documentElement.dir);
+                }, 50);
+            }
+        });
     </script>
 </body>
 </html>

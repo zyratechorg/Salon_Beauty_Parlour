@@ -1,6 +1,21 @@
 // Shared logic for BioPulse Diagnostics
 
 document.addEventListener('DOMContentLoaded', () => {
+    // RTL State Persistence
+    const savedDir = localStorage.getItem('dir') || 'ltr';
+    document.documentElement.dir = savedDir;
+
+    // Listen to clicks on any RTL button/toggle
+    document.body.addEventListener('click', (e) => {
+        const rtlToggle = e.target.closest('[onclick*="document.documentElement.dir"]') || 
+                          (e.target.textContent && e.target.textContent.trim() === 'RTL');
+        if (rtlToggle) {
+            setTimeout(() => {
+                localStorage.setItem('dir', document.documentElement.dir);
+            }, 50);
+        }
+    });
+
     lucide.createIcons();
 
     // Theme Management
@@ -93,6 +108,11 @@ document.addEventListener('DOMContentLoaded', () => {
     const navLinks = document.querySelectorAll('nav a, #mobile-menu a');
     
     navLinks.forEach(link => {
+        // Skip logo link (handles Lucide i-to-svg conversion and flex styling)
+        if (link.querySelector('.lucide-scissors') || link.querySelector('[data-lucide="scissors"]') || link.classList.contains('flex')) {
+            return;
+        }
+
         const href = link.getAttribute('href');
         if (href === path) {
             // Update text color
@@ -104,6 +124,17 @@ document.addEventListener('DOMContentLoaded', () => {
             if (span) {
                 span.classList.remove('scale-x-0', 'group-hover:scale-x-100');
                 span.classList.add('scale-x-100');
+            }
+        } else {
+            // Reset highlight
+            link.classList.remove('text-brand-accent');
+            link.classList.add('text-brand-textSec');
+            
+            // Handle desktop underline span
+            const span = link.querySelector('span');
+            if (span) {
+                span.classList.add('scale-x-0', 'group-hover:scale-x-100');
+                span.classList.remove('scale-x-100');
             }
         }
     });
