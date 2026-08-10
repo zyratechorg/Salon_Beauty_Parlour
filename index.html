@@ -28,8 +28,7 @@
 <body class="bg-brand-bg text-brand-text transition-colors duration-300">
 
     <!-- Navbar -->
-    <nav
-        class="sticky top-0 z-50 bg-brand-bg border-b border-brand-border transition-colors duration-300">
+    <nav class="sticky top-0 z-50 bg-brand-bg border-b border-brand-border transition-colors duration-300">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex items-center justify-between h-20">
                 <!-- Logo -->
@@ -95,8 +94,12 @@
                         onclick="document.documentElement.dir = document.documentElement.dir === 'rtl' ? 'ltr' : 'rtl'">RTL</span>
 
 
-                    <a href="signup.html" class="px-5 py-2 rounded-full border border-brand-accent text-brand-text hover:bg-brand-accent hover:text-white transition-all duration-300 text-sm font-bold shadow-neon hover:shadow-neon-strong">Sign Up</a>
-                    <a href="appointments.html" class="px-5 py-2 rounded-full border border-brand-accent text-brand-accent hover:bg-brand-accent hover:text-white transition-all duration-300 text-sm font-bold shadow-neon hover:shadow-neon-strong">Book Now</a>
+                    <a href="signup.html"
+                        class="px-5 py-2 rounded-full border border-brand-accent text-brand-text hover:bg-brand-accent hover:text-white transition-all duration-300 text-sm font-bold shadow-neon hover:shadow-neon-strong">Sign
+                        Up</a>
+                    <a href="appointments.html"
+                        class="px-5 py-2 rounded-full border border-brand-accent text-brand-accent hover:bg-brand-accent hover:text-white transition-all duration-300 text-sm font-bold shadow-neon hover:shadow-neon-strong">Book
+                        Now</a>
                 </div>
 
                 <!-- Mobile Menu Button -->
@@ -111,28 +114,40 @@
         </div>
 
         <!-- Mobile Menu (Hidden by default) -->
-        <div id="mobile-menu" class="hidden min-[1100px]:hidden absolute top-20 start-0 w-full h-screen bg-black/50 z-40">
+        <div id="mobile-menu"
+            class="hidden min-[1100px]:hidden absolute top-20 start-0 w-full h-screen bg-black/50 z-40">
             <div
                 class="absolute end-0 top-0 w-64 h-full bg-brand-bgSec shadow-2xl p-6 flex flex-col space-y-6 transform transition-transform duration-300 border-s border-brand-border overflow-y-auto">
                 <div class="flex flex-col space-y-4">
-                    <a href="index.html" class="text-lg font-medium text-brand-textSec hover:text-brand-accent">Home 1</a>
-                    <a href="home-v2.html" class="text-lg font-medium text-brand-textSec hover:text-brand-accent">Home 2</a>
-                    <a href="about.html" class="text-lg font-medium text-brand-textSec hover:text-brand-accent">About</a>
-                    <a href="services.html" class="text-lg font-medium text-brand-textSec hover:text-brand-accent">Services</a>
-                    <a href="gallery.html" class="text-lg font-medium text-brand-textSec hover:text-brand-accent">Gallery</a>
-                    <a href="contact.html" class="text-lg font-medium text-brand-textSec hover:text-brand-accent">Contact</a>
+                    <a href="index.html" class="text-lg font-medium text-brand-textSec hover:text-brand-accent">Home
+                        1</a>
+                    <a href="home-v2.html" class="text-lg font-medium text-brand-textSec hover:text-brand-accent">Home
+                        2</a>
+                    <a href="about.html"
+                        class="text-lg font-medium text-brand-textSec hover:text-brand-accent">About</a>
+                    <a href="services.html"
+                        class="text-lg font-medium text-brand-textSec hover:text-brand-accent">Services</a>
+                    <a href="gallery.html"
+                        class="text-lg font-medium text-brand-textSec hover:text-brand-accent">Gallery</a>
+                    <a href="contact.html"
+                        class="text-lg font-medium text-brand-textSec hover:text-brand-accent">Contact</a>
                 </div>
 
                 <div class="pt-4 border-t border-brand-border flex flex-col space-y-3">
-                    <a href="signup.html" class="px-5 py-2 rounded-full border border-brand-accent text-brand-text hover:bg-brand-accent hover:text-white transition-all duration-300 text-sm font-bold shadow-neon hover:shadow-neon-strong text-center">Sign Up</a>
-                    <a href="appointments.html" class="px-5 py-2 rounded-full border border-brand-accent text-brand-accent hover:bg-brand-accent hover:text-white transition-all duration-300 text-sm font-bold shadow-neon hover:shadow-neon-strong text-center">Book Now</a>
+                    <a href="signup.html"
+                        class="px-5 py-2 rounded-full border border-brand-accent text-brand-text hover:bg-brand-accent hover:text-white transition-all duration-300 text-sm font-bold shadow-neon hover:shadow-neon-strong text-center">Sign
+                        Up</a>
+                    <a href="appointments.html"
+                        class="px-5 py-2 rounded-full border border-brand-accent text-brand-accent hover:bg-brand-accent hover:text-white transition-all duration-300 text-sm font-bold shadow-neon hover:shadow-neon-strong text-center">Book
+                        Now</a>
                 </div>
                 <div class="flex justify-between items-center px-2 mt-4">
                     <button id="mobile-theme-toggle"
                         class="p-2 rounded-full text-brand-textSec hover:text-brand-accent hover:bg-brand-bgSec transition-colors theme-icon flex items-center justify-center">
                         <!-- Icon will be inserted by JS -->
                     </button>
-                    <span class="text-brand-textSec font-bold text-sm cursor-pointer hover:text-brand-accent" onclick="document.documentElement.dir = document.documentElement.dir === 'rtl' ? 'ltr' : 'rtl'">RTL</span>
+                    <span class="text-brand-textSec font-bold text-sm cursor-pointer hover:text-brand-accent"
+                        onclick="document.documentElement.dir = document.documentElement.dir === 'rtl' ? 'ltr' : 'rtl'">RTL</span>
                 </div>
             </div>
         </div>
@@ -143,8 +158,8 @@
         <section
             class="relative min-h-55vh md:min-h-60vh lg:min-h-80vh flex items-center justify-center overflow-hidden bg-brand-bg">
             <div class="absolute inset-0 z-0">
-                <img src="assets/images/salon-hero.png"
-                    alt="Luxury Salon Interior" class="w-full h-full object-cover opacity-10">
+                <img src="assets/images/salon-hero.png" alt="Luxury Salon Interior"
+                    class="w-full h-full object-cover opacity-10">
                 <div class="absolute inset-0 bg-linear-to-b from-brand-bg/95 via-brand-bg/60 to-brand-bg"></div>
             </div>
 
@@ -182,9 +197,11 @@
                     class="bg-brand-bgSec/95 backdrop-blur p-6 rounded-2xl border border-brand-border shadow-[0_4px_20px_rgba(0,0,0,0.5)] border-t-4 border-t-brand-accent h-full text-center hover:-translate-y-[5px] hover:shadow-[0_8px_30px_rgba(212,175,55,0.3)] hover:border-brand-accent/70 transition-all duration-300">
                     <div class="flex flex-col items-center h-full">
                         <div class="w-full h-36 rounded-xl overflow-hidden mb-5 border border-brand-border relative">
-                            <img src="assets/images/salon-team.png" alt="Expert Stylists" class="w-full h-full object-cover">
+                            <img src="assets/images/salon-team.png" alt="Expert Stylists"
+                                class="w-full h-full object-cover">
                             <!-- Small floating icon badge -->
-                            <div class="absolute -bottom-3 left-1/2 -translate-x-1/2 p-2.5 bg-brand-bg rounded-full border border-brand-border shadow-[0_0_10px_rgba(212,175,55,0.2)]">
+                            <div
+                                class="absolute -bottom-3 left-1/2 -translate-x-1/2 p-2.5 bg-brand-bg rounded-full border border-brand-border shadow-[0_0_10px_rgba(212,175,55,0.2)]">
                                 <i data-lucide="scissors" class="h-5 w-5 text-brand-accent"></i>
                             </div>
                         </div>
@@ -201,15 +218,18 @@
                     class="bg-brand-bgSec/95 backdrop-blur p-6 rounded-2xl border border-brand-border shadow-[0_4px_20px_rgba(0,0,0,0.5)] border-t-4 border-t-brand-accent h-full text-center hover:-translate-y-[5px] hover:shadow-[0_8px_30px_rgba(212,175,55,0.3)] hover:border-brand-accent/70 transition-all duration-300">
                     <div class="flex flex-col items-center h-full">
                         <div class="w-full h-36 rounded-xl overflow-hidden mb-5 border border-brand-border relative">
-                            <img src="assets/images/salon-products.png" alt="Premium Products" class="w-full h-full object-cover">
+                            <img src="assets/images/salon-products.png" alt="Premium Products"
+                                class="w-full h-full object-cover">
                             <!-- Small floating icon badge -->
-                            <div class="absolute -bottom-3 left-1/2 -translate-x-1/2 p-2.5 bg-brand-bg rounded-full border border-brand-border shadow-[0_0_10px_rgba(212,175,55,0.2)]">
+                            <div
+                                class="absolute -bottom-3 left-1/2 -translate-x-1/2 p-2.5 bg-brand-bg rounded-full border border-brand-border shadow-[0_0_10px_rgba(212,175,55,0.2)]">
                                 <i data-lucide="star" class="h-5 w-5 text-brand-accent"></i>
                             </div>
                         </div>
                         <div class="pt-2">
                             <h3 class="text-lg font-bold text-brand-text mb-2">Premium Products</h3>
-                            <p class="text-brand-textSec text-sm">We use only the finest professional-grade beauty products
+                            <p class="text-brand-textSec text-sm">We use only the finest professional-grade beauty
+                                products
                                 from trusted global brands.</p>
                         </div>
                     </div>
@@ -219,15 +239,18 @@
                     class="bg-brand-bgSec/95 backdrop-blur p-6 rounded-2xl border border-brand-border shadow-[0_4px_20px_rgba(0,0,0,0.5)] border-t-4 border-t-brand-accent h-full text-center hover:-translate-y-[5px] hover:shadow-[0_8px_30px_rgba(212,175,55,0.3)] hover:border-brand-accent/70 transition-all duration-300">
                     <div class="flex flex-col items-center h-full">
                         <div class="w-full h-36 rounded-xl overflow-hidden mb-5 border border-brand-border relative">
-                            <img src="assets/images/skin-care-service.png" alt="Modern Techniques" class="w-full h-full object-cover">
+                            <img src="assets/images/skin-care-service.png" alt="Modern Techniques"
+                                class="w-full h-full object-cover">
                             <!-- Small floating icon badge -->
-                            <div class="absolute -bottom-3 left-1/2 -translate-x-1/2 p-2.5 bg-brand-bg rounded-full border border-brand-border shadow-[0_0_10px_rgba(212,175,55,0.2)]">
+                            <div
+                                class="absolute -bottom-3 left-1/2 -translate-x-1/2 p-2.5 bg-brand-bg rounded-full border border-brand-border shadow-[0_0_10px_rgba(212,175,55,0.2)]">
                                 <i data-lucide="sparkles" class="h-5 w-5 text-brand-accent"></i>
                             </div>
                         </div>
                         <div class="pt-2">
                             <h3 class="text-lg font-bold text-brand-text mb-2">Modern Techniques</h3>
-                            <p class="text-brand-textSec text-sm">Staying updated with the latest trends and techniques in
+                            <p class="text-brand-textSec text-sm">Staying updated with the latest trends and techniques
+                                in
                                 the beauty industry.</p>
                         </div>
                     </div>
@@ -237,15 +260,18 @@
                     class="bg-brand-bgSec/95 backdrop-blur p-6 rounded-2xl border border-brand-border shadow-[0_4px_20px_rgba(0,0,0,0.5)] border-t-4 border-t-brand-accent h-full text-center hover:-translate-y-[5px] hover:shadow-[0_8px_30px_rgba(212,175,55,0.3)] hover:border-brand-accent/70 transition-all duration-300">
                     <div class="flex flex-col items-center h-full">
                         <div class="w-full h-36 rounded-xl overflow-hidden mb-5 border border-brand-border relative">
-                            <img src="assets/images/salon-hero.png" alt="Relaxing Ambiance" class="w-full h-full object-cover">
+                            <img src="assets/images/salon-hero.png" alt="Relaxing Ambiance"
+                                class="w-full h-full object-cover">
                             <!-- Small floating icon badge -->
-                            <div class="absolute -bottom-3 left-1/2 -translate-x-1/2 p-2.5 bg-brand-bg rounded-full border border-brand-border shadow-[0_0_10px_rgba(212,175,55,0.2)]">
+                            <div
+                                class="absolute -bottom-3 left-1/2 -translate-x-1/2 p-2.5 bg-brand-bg rounded-full border border-brand-border shadow-[0_0_10px_rgba(212,175,55,0.2)]">
                                 <i data-lucide="smile" class="h-5 w-5 text-brand-accent"></i>
                             </div>
                         </div>
                         <div class="pt-2">
                             <h3 class="text-lg font-bold text-brand-text mb-2">Relaxing Ambiance</h3>
-                            <p class="text-brand-textSec text-sm">Enjoy a calming and luxurious environment designed for your
+                            <p class="text-brand-textSec text-sm">Enjoy a calming and luxurious environment designed for
+                                your
                                 complete relaxation.</p>
                         </div>
                     </div>
@@ -270,7 +296,8 @@
                     <a href="services.html?category=Hair Care"
                         class="group bg-brand-bgSec/40 border border-brand-border rounded-3xl h-full flex flex-col justify-between items-center text-center hover:bg-brand-bgSec/80 hover:-translate-y-[5px] hover:shadow-[0_8px_30px_rgba(212,175,55,0.3)] hover:border-brand-accent/50 transition-all duration-300 overflow-hidden">
                         <div class="w-full h-48 overflow-hidden">
-                            <img src="assets/images/hair-care-service.png" alt="Hair Care Services" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                            <img src="assets/images/hair-care-service.png" alt="Hair Care Services"
+                                class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
                         </div>
                         <div class="flex flex-col items-center p-8">
                             <i data-lucide="scissors"
@@ -287,7 +314,8 @@
                     <a href="services.html?category=Skin Care"
                         class="group bg-brand-bgSec/40 border border-brand-border rounded-3xl h-full flex flex-col justify-between items-center text-center hover:bg-brand-bgSec/80 hover:-translate-y-[5px] hover:shadow-[0_8px_30px_rgba(212,175,55,0.3)] hover:border-brand-accent/50 transition-all duration-300 overflow-hidden">
                         <div class="w-full h-48 overflow-hidden">
-                            <img src="assets/images/skin-care-service.png" alt="Skin Care Services" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                            <img src="assets/images/skin-care-service.png" alt="Skin Care Services"
+                                class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
                         </div>
                         <div class="flex flex-col items-center p-8">
                             <i data-lucide="sparkles"
@@ -304,7 +332,8 @@
                     <a href="services.html?category=Nail Treatments"
                         class="group bg-brand-bgSec/40 border border-brand-border rounded-3xl h-full flex flex-col justify-between items-center text-center hover:bg-brand-bgSec/80 hover:-translate-y-[5px] hover:shadow-[0_8px_30px_rgba(212,175,55,0.3)] hover:border-brand-accent/50 transition-all duration-300 overflow-hidden">
                         <div class="w-full h-48 overflow-hidden">
-                            <img src="assets/images/nail-treatment.png" alt="Nail Treatment Services" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                            <img src="assets/images/nail-treatment.png" alt="Nail Treatment Services"
+                                class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
                         </div>
                         <div class="flex flex-col items-center p-8">
                             <i data-lucide="smile"
@@ -387,19 +416,29 @@
         <section class="py-20 bg-brand-bgSec border-t border-brand-border">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div class="text-center mb-16">
-                    <h2 class="text-3xl md:text-4xl font-heading font-bold text-brand-text mb-4">What Our Clients Say</h2>
-                    <p class="text-brand-textSec max-w-2xl mx-auto">Real stories from real people who trust us with their beauty needs.</p>
+                    <h2 class="text-3xl md:text-4xl font-heading font-bold text-brand-text mb-4">What Our Clients Say
+                    </h2>
+                    <p class="text-brand-textSec max-w-2xl mx-auto">Real stories from real people who trust us with
+                        their beauty needs.</p>
                 </div>
                 <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
                     <!-- Testimonial 1 -->
-                    <div class="bg-brand-bg p-8 rounded-2xl border border-brand-border shadow-lg relative flex flex-col h-full">
+                    <div
+                        class="bg-brand-bg p-8 rounded-2xl border border-brand-border shadow-lg relative flex flex-col h-full">
                         <i data-lucide="quote" class="absolute top-6 right-6 h-8 w-8 text-brand-accent/20"></i>
                         <div class="flex text-brand-accent mb-4">
-                            <i data-lucide="star" class="h-4 w-4 fill-current"></i><i data-lucide="star" class="h-4 w-4 fill-current"></i><i data-lucide="star" class="h-4 w-4 fill-current"></i><i data-lucide="star" class="h-4 w-4 fill-current"></i><i data-lucide="star" class="h-4 w-4 fill-current"></i>
+                            <i data-lucide="star" class="h-4 w-4 fill-current"></i><i data-lucide="star"
+                                class="h-4 w-4 fill-current"></i><i data-lucide="star"
+                                class="h-4 w-4 fill-current"></i><i data-lucide="star"
+                                class="h-4 w-4 fill-current"></i><i data-lucide="star" class="h-4 w-4 fill-current"></i>
                         </div>
-                        <p class="text-brand-textSec mb-6 italic flex-grow">"Absolutely amazing experience! The staff is so professional and they really listen to what you want. My hair has never looked better."</p>
+                        <p class="text-brand-textSec mb-6 italic flex-grow">"Absolutely amazing experience! The staff is
+                            so professional and they really listen to what you want. My hair has never looked better."
+                        </p>
                         <div class="flex items-center mt-auto">
-                            <div class="w-10 h-10 rounded-full bg-brand-accent/20 flex items-center justify-center text-brand-accent font-bold mr-3">S</div>
+                            <div
+                                class="w-10 h-10 rounded-full bg-brand-accent/20 flex items-center justify-center text-brand-accent font-bold mr-3">
+                                S</div>
                             <div>
                                 <h4 class="text-brand-text font-bold text-sm">Sarah Jenkins</h4>
                                 <span class="text-xs text-brand-textSec">Loyal Client</span>
@@ -407,29 +446,44 @@
                         </div>
                     </div>
                     <!-- Testimonial 2 -->
-                    <div class="bg-brand-bg p-8 rounded-2xl border border-brand-border shadow-lg relative flex flex-col h-full">
+                    <div
+                        class="bg-brand-bg p-8 rounded-2xl border border-brand-border shadow-lg relative flex flex-col h-full">
                         <i data-lucide="quote" class="absolute top-6 right-6 h-8 w-8 text-brand-accent/20"></i>
                         <div class="flex text-brand-accent mb-4">
-                            <i data-lucide="star" class="h-4 w-4 fill-current"></i><i data-lucide="star" class="h-4 w-4 fill-current"></i><i data-lucide="star" class="h-4 w-4 fill-current"></i><i data-lucide="star" class="h-4 w-4 fill-current"></i><i data-lucide="star" class="h-4 w-4 fill-current"></i>
+                            <i data-lucide="star" class="h-4 w-4 fill-current"></i><i data-lucide="star"
+                                class="h-4 w-4 fill-current"></i><i data-lucide="star"
+                                class="h-4 w-4 fill-current"></i><i data-lucide="star"
+                                class="h-4 w-4 fill-current"></i><i data-lucide="star" class="h-4 w-4 fill-current"></i>
                         </div>
-                        <p class="text-brand-textSec mb-6 italic flex-grow">"I came here for my bridal makeup and they did a phenomenal job. The makeup lasted all night and looked flawless in photos."</p>
+                        <p class="text-brand-textSec mb-6 italic flex-grow">"I came here for my bridal makeup and they
+                            did a phenomenal job. The makeup lasted all night and looked flawless in photos."</p>
                         <div class="flex items-center mt-auto">
-                            <div class="w-10 h-10 rounded-full bg-brand-accent/20 flex items-center justify-center text-brand-accent font-bold mr-3">M</div>
+                            <div
+                                class="w-10 h-10 rounded-full bg-brand-accent/20 flex items-center justify-center text-brand-accent font-bold mr-3">
+                                M</div>
                             <div>
-                                <h4 class="text-brand-text font-bold text-sm">Michelle Gomez</h4>
+                                <h4 class="text-brand-text font-bold text-sm">Michel Gomez</h4>
                                 <span class="text-xs text-brand-textSec">Bridal Client</span>
                             </div>
                         </div>
                     </div>
                     <!-- Testimonial 3 -->
-                    <div class="bg-brand-bg p-8 rounded-2xl border border-brand-border shadow-lg relative flex flex-col h-full">
+                    <div
+                        class="bg-brand-bg p-8 rounded-2xl border border-brand-border shadow-lg relative flex flex-col h-full">
                         <i data-lucide="quote" class="absolute top-6 right-6 h-8 w-8 text-brand-accent/20"></i>
                         <div class="flex text-brand-accent mb-4">
-                            <i data-lucide="star" class="h-4 w-4 fill-current"></i><i data-lucide="star" class="h-4 w-4 fill-current"></i><i data-lucide="star" class="h-4 w-4 fill-current"></i><i data-lucide="star" class="h-4 w-4 fill-current"></i><i data-lucide="star" class="h-4 w-4 fill-current"></i>
+                            <i data-lucide="star" class="h-4 w-4 fill-current"></i><i data-lucide="star"
+                                class="h-4 w-4 fill-current"></i><i data-lucide="star"
+                                class="h-4 w-4 fill-current"></i><i data-lucide="star"
+                                class="h-4 w-4 fill-current"></i><i data-lucide="star" class="h-4 w-4 fill-current"></i>
                         </div>
-                        <p class="text-brand-textSec mb-6 italic flex-grow">"The facial treatments are out of this world. So relaxing and my skin feels completely rejuvenated. Highly recommend the glow facial!"</p>
+                        <p class="text-brand-textSec mb-6 italic flex-grow">"The facial treatments are out of this
+                            world. So relaxing and my skin feels completely rejuvenated. Highly recommend the glow
+                            facial!"</p>
                         <div class="flex items-center mt-auto">
-                            <div class="w-10 h-10 rounded-full bg-brand-accent/20 flex items-center justify-center text-brand-accent font-bold mr-3">E</div>
+                            <div
+                                class="w-10 h-10 rounded-full bg-brand-accent/20 flex items-center justify-center text-brand-accent font-bold mr-3">
+                                E</div>
                             <div>
                                 <h4 class="text-brand-text font-bold text-sm">Emily Chen</h4>
                                 <span class="text-xs text-brand-textSec">Regular Client</span>
@@ -443,16 +497,23 @@
         <!-- Newsletter Section -->
         <section class="py-20 bg-brand-bg border-t border-brand-border relative overflow-hidden">
             <!-- Decorative circle -->
-            <div class="absolute top-1/2 left-0 -translate-y-1/2 -translate-x-1/2 w-96 h-96 bg-brand-accent/5 rounded-full blur-3xl"></div>
-            
+            <div
+                class="absolute top-1/2 left-0 -translate-y-1/2 -translate-x-1/2 w-96 h-96 bg-brand-accent/5 rounded-full blur-3xl">
+            </div>
+
             <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
                 <i data-lucide="mail" class="h-12 w-12 text-brand-accent mx-auto mb-6"></i>
-                <h2 class="text-3xl md:text-4xl font-heading font-bold text-brand-text mb-4">Subscribe for Beauty Tips & Offers</h2>
-                <p class="text-brand-textSec mb-8">Join our newsletter to receive exclusive discounts, expert beauty advice, and early access to our seasonal promotions.</p>
-                
+                <h2 class="text-3xl md:text-4xl font-heading font-bold text-brand-text mb-4">Subscribe for Beauty Tips &
+                    Offers</h2>
+                <p class="text-brand-textSec mb-8">Join our newsletter to receive exclusive discounts, expert beauty
+                    advice, and early access to our seasonal promotions.</p>
+
                 <form class="flex flex-col sm:flex-row max-w-xl mx-auto gap-4" onsubmit="event.preventDefault();">
-                    <input type="email" placeholder="Enter your email address" class="flex-grow bg-brand-bgSec border border-brand-border rounded-full px-6 py-4 text-brand-text focus:outline-none focus:border-brand-accent transition-colors" required>
-                    <button type="submit" class="bg-brand-accent text-white font-bold rounded-full px-8 py-4 hover:bg-brand-accentSec transition-colors whitespace-nowrap shadow-neon hover:shadow-neon-strong">
+                    <input type="email" placeholder="Enter your email address"
+                        class="flex-grow bg-brand-bgSec border border-brand-border rounded-full px-6 py-4 text-brand-text focus:outline-none focus:border-brand-accent transition-colors"
+                        required>
+                    <button type="submit"
+                        class="bg-brand-accent text-white font-bold rounded-full px-8 py-4 hover:bg-brand-accentSec transition-colors whitespace-nowrap shadow-neon hover:shadow-neon-strong">
                         Subscribe Now
                     </button>
                 </form>
@@ -462,12 +523,12 @@
         <!-- CTA Section -->
         <section class="relative py-24 overflow-hidden border-t border-brand-border">
             <div class="absolute inset-0 z-0">
-                <img src="assets/images/salon-cta-bg.png"
-                    alt="Salon Beauty Tools" class="w-full h-full object-cover">
+                <img src="assets/images/salon-cta-bg.png" alt="Salon Beauty Tools" class="w-full h-full object-cover">
                 <div class="absolute inset-0 bg-linear-to-t from-black via-black/80 to-black/60 backdrop-blur-sm"></div>
             </div>
             <div class="max-w-4xl mx-auto px-4 relative z-10 text-center">
-                <h2 class="text-4xl md:text-5xl font-heading font-bold mb-6 text-white">Ready to prioritize your beauty?</h2>
+                <h2 class="text-4xl md:text-5xl font-heading font-bold mb-6 text-white">Ready to prioritize your beauty?
+                </h2>
                 <p class="text-gray-300 mb-8 text-lg">Join thousands of satisfied clients who trust Glamour Salon
                     for their beauty transformations.</p>
                 <div class="flex justify-center">
