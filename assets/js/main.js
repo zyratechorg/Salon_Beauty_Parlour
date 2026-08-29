@@ -1,4 +1,4 @@
-// Shared logic for BioPulse Diagnostics
+// Shared logic for Glamour Salon
 
 document.addEventListener('DOMContentLoaded', () => {
     // RTL State Persistence

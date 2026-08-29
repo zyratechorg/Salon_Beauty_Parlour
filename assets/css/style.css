@@ -167,10 +167,30 @@ input[type="submit"]:hover {
   color: #111 !important; /* distinct text color on hover for outlined buttons */
 }
 
-/* CTA filled buttons (bg-brand-accent) - ALWAYS white text and gold bg */
+/* Gold text dark outline border & shadow utility for high contrast hero visibility */
+.hero-gold-text,
+.text-brand-accent-stroke,
+.gold-text-stroke {
+  color: var(--brand-accent);
+  text-shadow: 
+    0 1px 3px rgba(0, 0, 0, 0.9),
+    0 0 2px rgba(0, 0, 0, 0.9),
+    -1px -1px 0 rgba(0, 0, 0, 0.8),
+    1px -1px 0 rgba(0, 0, 0, 0.8),
+    -1px 1px 0 rgba(0, 0, 0, 0.8),
+    1px 1px 0 rgba(0, 0, 0, 0.8);
+  -webkit-text-stroke: 0.6px rgba(0, 0, 0, 0.7);
+}
+
+/* CTA filled buttons (bg-brand-accent) */
 .bg-brand-accent {
   background-color: var(--brand-accent) !important;
-  color: #fff !important;
+}
+
+.bg-brand-accent.text-black,
+a.bg-brand-accent.text-black,
+button.bg-brand-accent.text-black {
+  color: #000000 !important;
 }
 
 /* Specific overrides for CTA buttons */
@@ -178,5 +198,4 @@ a[class*="bg-brand-accent"]:hover,
 button[class*="bg-brand-accent"]:hover,
 .bg-brand-accent:hover {
   background-color: #b8972e !important; /* a noticeably darker gold for active state */
-  color: #fff !important;
 }
