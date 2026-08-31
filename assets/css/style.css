@@ -57,10 +57,12 @@ body {
 
 /* Animations */
 @keyframes float {
+
   0%,
   100% {
     transform: translateY(0);
   }
+
   50% {
     transform: translateY(-20px);
   }
@@ -108,17 +110,20 @@ body {
   0% {
     transform: translateX(0);
   }
+
   100% {
     transform: translateX(-50%);
   }
 }
 
 @keyframes pulse-slow {
+
   0%,
   100% {
     opacity: 0.2;
     transform: scale(1);
   }
+
   50% {
     opacity: 0.4;
     transform: scale(1.1);
@@ -164,32 +169,146 @@ input[type="submit"] {
 button:not(.theme-icon):not(#menu-toggle):not(.icon-btn):not(.social-btn):hover,
 input[type="submit"]:hover {
   background-color: var(--brand-accent) !important;
-  color: #111 !important; /* distinct text color on hover for outlined buttons */
+  color: #111 !important;
+  /* distinct text color on hover for outlined buttons */
 }
 
-/* Gold text dark outline border & shadow utility for high contrast hero visibility */
+/* Gold text utility for hero visibility */
 .hero-gold-text,
 .text-brand-accent-stroke,
 .gold-text-stroke {
-  color: var(--brand-accent);
-  text-shadow: 
-    0 1px 3px rgba(0, 0, 0, 0.9),
-    0 0 2px rgba(0, 0, 0, 0.9),
-    -1px -1px 0 rgba(0, 0, 0, 0.8),
-    1px -1px 0 rgba(0, 0, 0, 0.8),
-    -1px 1px 0 rgba(0, 0, 0, 0.8),
-    1px 1px 0 rgba(0, 0, 0, 0.8);
-  -webkit-text-stroke: 0.6px rgba(0, 0, 0, 0.7);
+  color: var(--brand-accent) !important;
+  text-shadow: none !important;
+  -webkit-text-stroke: 0 !important;
 }
 
-/* CTA filled buttons (bg-brand-accent) */
-.bg-brand-accent {
+/* ========================================
+   Hero Section Universal Dark Theme Lock
+   ======================================== */
+
+/* Ensure Hero Section ALWAYS maintains dark mode appearance in both Light and Dark themes */
+.hero-section,
+[data-theme='light'] .hero-section {
+  background-color: #111111 !important;
+  color: #ffffff !important;
+}
+
+/* Force hero headings to stay bright WHITE in all themes */
+.hero-section h1,
+.hero-section h2,
+.hero-section h3,
+.hero-title,
+[data-theme='light'] .hero-section h1,
+[data-theme='light'] .hero-section h2,
+[data-theme='light'] .hero-section h3,
+[data-theme='light'] .hero-title {
+  color: #ffffff !important;
+  -webkit-text-stroke: 0 !important;
+  text-shadow: none !important;
+}
+
+/* Force hero subtext to stay bright WHITE in all themes */
+.hero-section p,
+.hero-desc,
+[data-theme='light'] .hero-section p,
+[data-theme='light'] .hero-desc {
+  color: #e5e5e5 !important;
+  -webkit-text-stroke: 0 !important;
+  text-shadow: none !important;
+}
+
+/* Force gold accent text in hero sections to stay GOLD in all themes */
+.hero-section .text-brand-accent,
+.hero-section .gold-text-stroke,
+.hero-section .hero-gold-text,
+.hero-section .text-brand-accent-stroke,
+[data-theme='light'] .hero-section .text-brand-accent,
+[data-theme='light'] .hero-section .gold-text-stroke,
+[data-theme='light'] .hero-section .hero-gold-text {
+  color: #d4af37 !important;
+  -webkit-text-stroke: 0 !important;
+  text-shadow: none !important;
+}
+
+/* Force badge pills and category pills in hero section to stay dark background with gold/white text */
+.hero-section div[class*="rounded-full"][class*="border-2"],
+.hero-section span[class*="rounded-full"]:not(.bg-brand-accent):not(.text-black),
+[data-theme='light'] .hero-section div[class*="rounded-full"][class*="border-2"],
+[data-theme='light'] .hero-section span[class*="rounded-full"]:not(.bg-brand-accent):not(.text-black) {
+  background-color: #111111 !important;
+  color: #ffffff !important;
+}
+
+.hero-section span[class*="rounded-full"].bg-brand-accent,
+.hero-section span[class*="rounded-full"].text-black,
+[data-theme='light'] .hero-section span[class*="rounded-full"].bg-brand-accent,
+[data-theme='light'] .hero-section span[class*="rounded-full"].text-black {
   background-color: var(--brand-accent) !important;
+  color: #000000 !important;
 }
 
-.bg-brand-accent.text-black,
-a.bg-brand-accent.text-black,
-button.bg-brand-accent.text-black {
+/* Force stat cards inside hero section to stay dark background with white text & gold numbers */
+.hero-section div[class*="bg-brand-bgSec"],
+[data-theme='light'] .hero-section div[class*="bg-brand-bgSec"] {
+  background-color: #1a1a1a !important;
+  border-color: #333333 !important;
+}
+
+.hero-section div[class*="bg-brand-bgSec"] span:not(.text-black),
+[data-theme='light'] .hero-section div[class*="bg-brand-bgSec"] span:not(.text-black) {
+  color: #ffffff !important;
+}
+
+.hero-section div[class*="bg-brand-bgSec"] span.text-brand-accent,
+[data-theme='light'] .hero-section div[class*="bg-brand-bgSec"] span.text-brand-accent {
+  color: #d4af37 !important;
+}
+
+/* Force outlined hero buttons to stay dark background with crisp WHITE text */
+.hero-section a:not([class*="bg-brand-accent"]),
+.hero-section a.text-brand-text:not([class*="bg-brand-accent"]),
+[data-theme='light'] .hero-section a:not([class*="bg-brand-accent"]),
+[data-theme='light'] .hero-section a.text-brand-text:not([class*="bg-brand-accent"]) {
+  background-color: rgba(17, 17, 17, 0.85) !important;
+  color: #ffffff !important;
+  border-color: rgba(255, 255, 255, 0.85) !important;
+}
+
+/* Hover state for outlined hero buttons - fills gold with black text */
+.hero-section a:not([class*="bg-brand-accent"]):hover,
+.hero-section a.text-brand-text:not([class*="bg-brand-accent"]):hover,
+[data-theme='light'] .hero-section a:not([class*="bg-brand-accent"]):hover,
+[data-theme='light'] .hero-section a.text-brand-text:not([class*="bg-brand-accent"]):hover {
+  background-color: var(--brand-accent) !important;
+  color: #000000 !important;
+  border-color: var(--brand-accent) !important;
+}
+
+/* Universal High Contrast Hero Text Lock for all child text elements */
+.hero-section .text-brand-text,
+[data-theme='light'] .hero-section .text-brand-text {
+  color: #ffffff !important;
+}
+
+.hero-section .text-brand-textSec,
+[data-theme='light'] .hero-section .text-brand-textSec {
+  color: #d1d5db !important;
+}
+
+/* Primary filled CTA button inside hero sections */
+.hero-section a.bg-brand-accent,
+.hero-section button.bg-brand-accent,
+[data-theme='light'] .hero-section a.bg-brand-accent,
+[data-theme='light'] .hero-section button.bg-brand-accent {
+  background-color: var(--brand-accent) !important;
+  color: #000000 !important;
+}
+
+.hero-section a.bg-brand-accent:hover,
+.hero-section button.bg-brand-accent:hover,
+[data-theme='light'] .hero-section a.bg-brand-accent:hover,
+[data-theme='light'] .hero-section button.bg-brand-accent:hover {
+  background-color: #b8972e !important;
   color: #000000 !important;
 }
 
@@ -197,5 +316,76 @@ button.bg-brand-accent.text-black {
 a[class*="bg-brand-accent"]:hover,
 button[class*="bg-brand-accent"]:hover,
 .bg-brand-accent:hover {
-  background-color: #b8972e !important; /* a noticeably darker gold for active state */
+  background-color: #b8972e !important;
+  /* a noticeably darker gold for active state */
+}
+
+/* ========================================
+   Signature Packages Tab View (768px) & Card Alignment
+   ======================================== */
+
+/* Package Card Feature List - Center-Left Alignment System */
+.package-card ul {
+  display: inline-flex !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
+  width: fit-content !important;
+  max-width: 100% !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  text-align: left !important;
+}
+
+.package-card ul li {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  text-align: left !important;
+  gap: 0.75rem !important;
+  width: 100% !important;
+}
+
+@media (max-width: 1023px) {
+  .packages-grid {
+    grid-template-columns: 1fr !important;
+    justify-items: center !important;
+    max-width: 680px !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+  }
+
+  .packages-grid .package-card {
+    width: 100% !important;
+    max-width: 620px !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    text-align: center !important;
+  }
+
+  .packages-grid .package-card .flex-1 {
+    align-items: center !important;
+  }
+
+  .packages-grid .package-card span[class*="rounded-full"] {
+    margin-left: auto !important;
+    margin-right: auto !important;
+  }
+
+  .packages-grid .package-card div[class*="flex items-baseline"] {
+    justify-content: center !important;
+  }
+
+  .packages-grid .package-card a[href*="appointments.html"] {
+    max-width: 380px !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+  }
+}
+
+.package-card {
+  transition: transform 0.4s ease, box-shadow 0.4s ease, border-color 0.4s ease;
+}
+
+.package-card:hover {
+  transform: translateY(-6px);
 }
